@@ -1,0 +1,5 @@
+# Local git worktrees
+worktrees/
+
+# macOS metadata
+.DS_Store
