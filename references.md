@@ -26,7 +26,7 @@
 - **Doc hygiene:** linters (ESLint), type‑safety (TS), GitHub Actions for build/links/a11y checks.  
 
 ## 5) URLs inspired from
-- https://www.quantum-machines.co/ >> the color palette, 
+- https://www.quantum-machines.co/ >> the color palette, overall look and feel, particularly the large footnote area below down at the end of page for including industry wide use cases showcasing tons of info in limited area.
 - https://konghq.com/ > things to refer particular , with kong/without kong tab, the circle image -- taking this as templae reference we can build Quantum ecosystem with Unified Godquantum OS in centre Quantum communication, devices, network, internet, SDKs, library covered under one.
 - https://smallest.ai/ > the AI stack, i thought of showing quantum layers and OS using this approach.
 
