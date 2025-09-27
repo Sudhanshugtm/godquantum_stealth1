@@ -27,17 +27,6 @@ body {
   gap: 16px;
 }
 
-.hero__mark {
-  width: clamp(160px, 24vw, 220px);
-}
-
-.hero__mark img {
-  width: 100%;
-  height: auto;
-  display: block;
-  filter: drop-shadow(0 18px 36px rgba(15, 118, 110, 0.35));
-}
-
 .hero__badge {
   font-size: 0.75rem;
   letter-spacing: 0.24em;
@@ -64,10 +53,23 @@ body {
   gap: 48px;
 }
 
+.hero--simple {
+  text-align: center;
+  gap: 12px;
+}
+
+.layout--simple {
+  gap: 24px;
+}
+
 .variants {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 24px;
+}
+
+.variants--simple {
+  gap: 18px;
 }
 
 .variants article {
@@ -116,6 +118,25 @@ body {
   font-size: 0.7rem;
   cursor: pointer;
   text-decoration: none;
+}
+
+.actions__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-decoration: none;
+}
+
+.actions__link:hover {
+  border-color: rgba(37, 99, 235, 0.8);
 }
 
 .actions a {

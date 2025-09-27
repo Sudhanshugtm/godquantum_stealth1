@@ -3,90 +3,38 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Godquantum Systems — Design Variant Gallery</title>
+    <title>Godquantum Systems — Landing Page Options</title>
     <link rel="stylesheet" href="gallery.css" />
   </head>
   <body>
-    <header class="hero">
-      <div class="hero__mark">
-        <img src="assets/godquantum_logo_typograph.png" alt="Godquantum Systems logotype" />
-      </div>
-      <div class="hero__badge">Multi-aesthetic exploration</div>
-      <h1>Godquantum Systems — Continental Design Gallery</h1>
-      <p>
-        Explore four concept directions for the Godquantum Quantum OS landing page, each crafted through the lens of a leading
-        design tradition. Launch a variant to view the full experience or open it inside the live preview below.
-      </p>
+    <header class="hero hero--simple">
+      <h1>Godquantum Systems — Landing Page Directions</h1>
+      <p>Select a concept to open the full experience in a new tab.</p>
     </header>
 
-    <main class="layout">
-      <section class="variants">
-        <article data-variant="swiss">
-          <h2>Swiss International Style</h2>
-          <p>Grid-first, typographic discipline, red accents, and precision reminiscent of Zürich studios.</p>
-          <div class="meta">Typography: Inter • Palette: crisp whites &amp; federal red</div>
-          <div class="actions">
-            <button data-preview="swiss">Preview</button>
-            <a href="swiss/index.html" target="_blank" rel="noopener">Open</a>
-          </div>
+    <main class="layout layout--simple">
+      <section class="variants variants--simple">
+        <article>
+          <h2>Option A</h2>
+          <p>Grid-led, high-clarity layout with disciplined typography and Quantum OS storytelling.</p>
+          <a class="actions__link" href="swiss/index.html" target="_blank" rel="noopener">Open concept</a>
         </article>
-        <article data-variant="danish">
-          <h2>Danish Humanist Minimalism</h2>
-          <p>Warm, human-centred minimalism inspired by Copenhagen furniture, tactility, and soft gradients.</p>
-          <div class="meta">Typography: Space Grotesk • Palette: sand, mist, cobalt</div>
-          <div class="actions">
-            <button data-preview="danish">Preview</button>
-            <a href="danish/index.html" target="_blank" rel="noopener">Open</a>
-          </div>
+        <article>
+          <h2>Option B</h2>
+          <p>Warm minimalism with gentle gradients, collaborative partner tone, and calm interactions.</p>
+          <a class="actions__link" href="danish/index.html" target="_blank" rel="noopener">Open concept</a>
         </article>
-        <article data-variant="german">
-          <h2>German Systems Engineering</h2>
-          <p>High-contrast, Bauhaus-inspired grids with functional typography and industrial precision.</p>
-          <div class="meta">Typography: IBM Plex Sans • Palette: black, signal red, amber</div>
-          <div class="actions">
-            <button data-preview="german">Preview</button>
-            <a href="german/index.html" target="_blank" rel="noopener">Open</a>
-          </div>
+        <article>
+          <h2>Option C</h2>
+          <p>System-driven hierarchy, engineering precision, and emphasised Quantum OS modules.</p>
+          <a class="actions__link" href="german/index.html" target="_blank" rel="noopener">Open concept</a>
         </article>
-        <article data-variant="japanese">
-          <h2>Japanese Quiet Minimalism</h2>
-          <p>Ma-inspired whitespace, gentle typography, and ceremonial calm with crimson accents.</p>
-          <div class="meta">Typography: Noto Sans JP • Palette: rice paper, sumi ink, vermilion</div>
-          <div class="actions">
-            <button data-preview="japanese">Preview</button>
-            <a href="japanese/index.html" target="_blank" rel="noopener">Open</a>
-          </div>
+        <article>
+          <h2>Option D</h2>
+          <p>Whitespace-led calm, ritual sequencing, and high-trust tone for mission-critical pilots.</p>
+          <a class="actions__link" href="japanese/index.html" target="_blank" rel="noopener">Open concept</a>
         </article>
-      </section>
-
-      <section class="preview">
-        <header>
-          <h2>Live preview</h2>
-          <p>Select a variant to load it in the frame. Open it in a new tab for the full experience.</p>
-        </header>
-        <iframe id="variant-frame" title="Design preview" loading="lazy" src="swiss/index.html"></iframe>
       </section>
     </main>
-
-    <footer class="footer">
-      <p>
-        Built with Git worktrees. Each aesthetic lives on an independent branch, making it easy to iterate, compare, and deploy
-        to GitHub Pages.
-      </p>
-    </footer>
-
-    <script>
-      const iframe = document.getElementById("variant-frame");
-      document.querySelectorAll("[data-preview]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const variant = btn.dataset.preview;
-          iframe.src = `${variant}/index.html`;
-          document.querySelectorAll(".variants article").forEach((article) => {
-            article.classList.toggle("is-active", article.dataset.variant === variant);
-          });
-        });
-      });
-      document.querySelector('[data-preview="swiss"]').click();
-    </script>
   </body>
 </html>
